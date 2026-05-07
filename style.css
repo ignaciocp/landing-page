@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+}
+
+.header {
+  padding: 0 200px;
+  background-color: rgb(124, 174, 218);
+}
+.top-header {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 10px 20px;
+  align-items: center;
+}
+
+.top-header ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+.top-header a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.top-header a:hover {
+  color: white;
+}
+
+.top-header h1 {
+  color: #1f2937;
+  margin: 0;
+}
+
+.bottom-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.right-hero img {
+  width: 350px;
+  padding: 50px;
+}
