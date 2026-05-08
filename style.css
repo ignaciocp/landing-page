@@ -51,10 +51,25 @@ body {
   margin: 0 auto;
 }
 
+.right-hero {
+  display: flex;
+  width: 600px;
+  height: 430px;
+}
+
 .right-hero img {
-  width: 380px;
-  max-width: 100%;
-  border-radius: 10px;
+  width: 0px;
+  flex-grow: 1;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: 0.5s ease;
+}
+
+.right-hero img:hover {
+  cursor: crosshair;
+  width: 300px;
+  opacity: 1;
+  filter: contrast(120%);
 }
 
 .left-hero h1 {
